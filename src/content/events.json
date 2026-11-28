@@ -165,7 +165,16 @@
     "registration": "closed",
     "prerequisites": [],
     "agenda": [],
-    "gallery": [],
+    "gallery": [
+      "/images/ACT1.jpg",
+      "/images/ACT2.jpg",
+      "/images/ACT3.jpg",
+      "/images/ACT4.jpg",
+      "/images/ACT5.jpg",
+      "/images/ACT6.jpg",
+      "/images/ACT7.jpg",
+      "/images/ACT8.jpg"
+    ],
     "slug": "beyond-the-surface",
     "title": "Beyond the Surface: Bypassing Defenses & Gaining Persistence",
     "shortTitle": "Understand vulnerabilities. Build stronger defenses.",
@@ -193,7 +202,20 @@
         "role": "Moderator · The Cyphers",
         "image": "/images/deta.webp"
       }
-    ]
+    ],
+    "recordings": [
+      {
+        "title": "Study Jam Highlight: Group Photo & Lab Session (GDSC × ACT)",
+        "url": "https://drive.google.com/file/d/1P31dj78SGiFJvfzJW5XRMO2KBkrStMAW/view",
+        "thumbnail": "/images/vid-act-1.jpg"
+      },
+      {
+        "title": "Study Jam Highlight: Closing & Community Networking",
+        "url": "https://drive.google.com/file/d/1s2UvCVtQKgcVOobJQuYBXOe7Z6sFRDTc/view",
+        "thumbnail": "/images/vid-act-2.jpg"
+      }
+    ],
+    "documentationUrl": "https://drive.google.com/drive/folders/17qD1n3wSWDE-ofe8yAdmwxwwtpLrdKSv"
   },
   {
     "slug": "ngabuburit-ai-chatbot",
@@ -362,5 +384,109 @@
         "thumbnail": "/images/yt-deepfake.jpg"
       }
     ]
+  },
+  {
+    "slug": "roblox-studio-virtual-world",
+    "title": "The Pixels Game Dev Series: Build Your First Virtual World with Roblox Studio",
+    "shortTitle": "Pengenalan Roblox Creator Hub dan fundamental 3D map building.",
+    "division": "The Pixels",
+    "format": "Offline",
+    "kind": "Workshop",
+    "start": "2026-04-11T13:00:00+07:00",
+    "end": "2026-04-11T15:30:00+07:00",
+    "image": "/images/RobloxStudio.jpg",
+    "description": "Discover the developer side of Roblox with Abdul Aziz and Nazma Nurlaila Tamam from Shinji Sho. Explore the Creator Hub ecosystem, practice navigating Workspace and Explorer, master 3D building fundamentals (Move, Scale, Rotate, Materials, Anchoring, Collisions), design UI/UX & avatar apparel, and publish your first virtual world.",
+    "location": "Lab Komputer FT1 · FTII UHAMKA",
+    "registrationUrl": null,
+    "registration": "closed",
+    "tags": [
+      "Roblox Studio",
+      "3D Building",
+      "Game Design",
+      "UI/UX",
+      "Scripting"
+    ],
+    "prerequisites": [
+      "Create and activate an active Roblox account prior to arriving at the lab.",
+      "Download and install Roblox Studio (game development IDE from create.roblox.com).",
+      "Download and install Roblox Player so you are ready for live playtesting."
+    ],
+    "agenda": [
+      {
+        "time": "13:00",
+        "title": "Opening & welcoming remarks",
+        "description": "Opening by moderator Jelita Eka Putri Rahmadhani followed by welcome remarks from the DSC UHAMKA Lead."
+      },
+      {
+        "time": "13:10",
+        "title": "Speaker introduction",
+        "description": "Introducing guest speakers from Shinji Sho: Abdul Aziz (Head Developer) and Nazma Nurlaila Tamam (Project Manager)."
+      },
+      {
+        "time": "13:15",
+        "title": "Theory: Creator Hub, game UI/UX & scripting",
+        "description": "Comparing player vs. developer ecosystems, Roblox Creator Hub monetization, Workspace/Explorer/Properties navigation, game UI/UX, and scripting basics."
+      },
+      {
+        "time": "13:35",
+        "title": "Case study: environment & avatar apparel assets",
+        "description": "Replicating real-world buildings in 3D blocks, designing custom shirts and jackets for avatars, and structuring in-game systems."
+      },
+      {
+        "time": "13:50",
+        "title": "Hands-on practicum: 3D Map Building",
+        "description": "Manipulating Parts (Move, Scale, Rotate), applying Materials & Lighting, configuring Anchoring and Collisions, and using Toolbox assets responsibly."
+      },
+      {
+        "time": "14:50",
+        "title": "Showcase, playtest & publish",
+        "description": "Playtesting creations in Studio, publishing worlds to play together, and showcasing selected participant maps."
+      },
+      {
+        "time": "15:10",
+        "title": "Q&A, certificate handover & closing",
+        "description": "Audience Q&A with Shinji Sho speakers, feedback collection, certificate and merchandise handover, and group documentation."
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Abdul Aziz",
+        "role": "Head Developer · Shinji Sho",
+        "image": "/images/AbdulAziz.jpg"
+      },
+      {
+        "name": "Nazma Nurlaila Tamam",
+        "role": "Project Manager · Shinji Sho",
+        "image": "/images/Nazma.jpg"
+      },
+      {
+        "name": "Jelita Eka Putri Rahmadhani",
+        "role": "Moderator · DSC UHAMKA",
+        "image": "/images/jelita.webp"
+      }
+    ],
+    "gallery": [
+      "/images/RBLX1.jpg",
+      "/images/RBLX2.jpg",
+      "/images/RBLX3.jpg",
+      "/images/RBLX4.jpg",
+      "/images/RBLX5.jpg",
+      "/images/RBLX6.jpg",
+      "/images/RBLX7.jpg",
+      "/images/RBLX8.jpg"
+    ],
+    "recordings": [
+      {
+        "title": "Workshop Highlight: Hands-On 3D Map Building in Roblox Studio",
+        "url": "https://drive.google.com/file/d/1iArb9EF-W2Pn4rQ83kvKw05Ry2ZunJXD/view",
+        "thumbnail": "/images/vid-rblx-1.jpg"
+      },
+      {
+        "title": "Session Highlight: Scripting & Game Systems by Abdul Aziz",
+        "url": "https://drive.google.com/file/d/1-GM4-2J9YMFW8Oiwp6ZoITDX9hRIAzIV/view",
+        "thumbnail": "/images/vid-rblx-2.jpg"
+      }
+    ],
+    "documentationUrl": "https://drive.google.com/drive/folders/1L5xHqDHOT7Ok_zDWOQ2zBFdEzRUs5rZb"
   }
 ]
