@@ -194,5 +194,173 @@
         "image": "/images/deta.webp"
       }
     ]
+  },
+  {
+    "slug": "ngabuburit-ai-chatbot",
+    "title": "NgabuburIT: Building Your First AI Chatbot",
+    "shortTitle": "Integrasi model AI dalam pengembangan website untuk portofolio.",
+    "division": "The Vectors",
+    "format": "Online",
+    "kind": "Workshop & study jam",
+    "start": "2026-02-22T14:00:00+07:00",
+    "end": "2026-02-22T17:00:00+07:00",
+    "image": "/images/NgabuburIT.jpg",
+    "description": "Learn how AI chatbots work from the ground up with Heykal Sayid: understand web foundations (HTML, CSS, and JavaScript), train an AI model in Google Colab, and integrate it into a portfolio-ready website.",
+    "location": "Online · Google Meet",
+    "registrationUrl": null,
+    "registration": "closed",
+    "tags": [
+      "AI Chatbot",
+      "Machine Learning",
+      "Google Colab",
+      "Web Development"
+    ],
+    "prerequisites": [
+      "Laptop or PC with a stable internet connection and a modern web browser.",
+      "Google account to access and run Python notebooks in Google Colab.",
+      "Basic familiarity with website building blocks (HTML, CSS, and JavaScript).",
+      "Code editor ready to connect your trained chatbot model to a web interface."
+    ],
+    "agenda": [
+      {
+        "time": "14:00",
+        "title": "Opening & participant briefing",
+        "description": "Welcome remarks, session guidelines, and overview led by moderator Fauziyah Salsabila."
+      },
+      {
+        "time": "14:15",
+        "title": "Speaker introduction & goals",
+        "description": "Introducing Heykal Sayid and framing how building an AI chatbot strengthens a student developer portfolio."
+      },
+      {
+        "time": "14:20",
+        "title": "Website & AI model theory",
+        "description": "Understanding websites (HTML, CSS, JavaScript), how AI models generate responses, and why Google Colab fits chatbot development."
+      },
+      {
+        "time": "14:35",
+        "title": "Hands-on: training the chatbot model & web UI",
+        "description": "Exploring a starter AI chatbot model in Google Colab and building the companion website layout."
+      },
+      {
+        "time": "15:35",
+        "title": "Short break",
+        "description": "Five-minute pause before connecting the model and frontend."
+      },
+      {
+        "time": "15:40",
+        "title": "Integrating the AI model into the website",
+        "description": "Connecting the trained model to the website so each participant has a working chatbot."
+      },
+      {
+        "time": "16:20",
+        "title": "Project showcase, Q&A & closing",
+        "description": "Demonstrating participant creations, interactive Q&A, feedback collection, and wrap-up."
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Heykal Sayid",
+        "role": "Speaker · AI Chatbot & Web Development",
+        "image": "/images/Heykal.jpg"
+      },
+      {
+        "name": "Fauziyah Salsabila",
+        "role": "Moderator · The Vectors",
+        "image": "/images/ziyah.webp"
+      }
+    ],
+    "gallery": [],
+    "recordings": [
+      {
+        "title": "The Vectors - NgabuburIT: Building Your First AI Chatbot",
+        "url": "https://youtu.be/a71JvdB8p9w",
+        "thumbnail": "/images/yt-chatbot.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "real-or-fake-deepfake-ai",
+    "title": "REAL or FAKE: Keamanan Data Pribadi di Era DeepFake AI",
+    "shortTitle": "Detect synthetic threats. Protect your digital identity.",
+    "division": "The Cyphers",
+    "format": "Online",
+    "kind": "Tech talk",
+    "start": "2026-01-31T15:00:00+07:00",
+    "end": "2026-01-31T17:00:00+07:00",
+    "image": "/images/Deepfake.jpg",
+    "description": "Uncover the cybersecurity risks behind Deepfake AI with Aura Shyfa Aulia and Rafi Diandra. Learn Indonesian personal data law (UU PDP & KUHP), threat vectors like Social Engineering 2.0, forensic checks in Forensically & ExifTool, and storage hygiene.",
+    "location": "Online · Google Meet",
+    "registrationUrl": null,
+    "registration": "closed",
+    "tags": [
+      "Cyber Security",
+      "Deepfake AI",
+      "Digital Forensics",
+      "UU PDP",
+      "OSINT"
+    ],
+    "prerequisites": [
+      "Laptop or mobile device with internet access for forensic verification demos.",
+      "Awareness of everyday social media privacy and account security settings.",
+      "Optional: explore web-based Forensically (Beta), ExifTool, and Google Lens for reverse image search."
+    ],
+    "agenda": [
+      {
+        "time": "15:00",
+        "title": "Opening & Deepfake orientation",
+        "description": "Moderator Regissya Anfieldasari opens the session; Aura Shyfa introduces how neural networks create both creative VFX and cyber threats."
+      },
+      {
+        "time": "15:05",
+        "title": "Indonesian legal framework (UU PDP & KUHP)",
+        "description": "Understanding biometric data protection under UU No. 27/2022 and disinformation/manipulation penalties under UU No. 1/2023."
+      },
+      {
+        "time": "15:10",
+        "title": "Primary threat vectors & case studies",
+        "description": "Breaking down Social Engineering 2.0, identity fraud, Business Email Compromise (BEC), broadcast hijacking, and live call verification tricks."
+      },
+      {
+        "time": "15:20",
+        "title": "Verification roadmap & Forensically demo",
+        "description": "Four-step detection (visual cues, OSINT, reverse image search, source corroboration) plus a live Error Level Analysis (ELA) walkthrough."
+      },
+      {
+        "time": "15:35",
+        "title": "Interactive 'Real or AI' quiz & #JuaraGCP update",
+        "description": "Eight-round audience challenge spotting generative AI images, followed by Google Cloud AI Study Jam (#JuaraGCP Season 12) highlights."
+      },
+      {
+        "time": "16:00",
+        "title": "Expert Q&A: Zero Trust & storage hygiene",
+        "description": "Aura Shyfa and Rafi Diandra discuss biometric misuse response, social media privacy, and residual data risks on HDD vs. SSD storage."
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Aura Shyfa Aulia",
+        "role": "Speaker · The Cyphers",
+        "image": "/images/aura.webp"
+      },
+      {
+        "name": "Rafi Diandra",
+        "role": "Co-Speaker & PIC · The Cyphers",
+        "image": "/images/Rafi.webp"
+      },
+      {
+        "name": "Regissya Anfieldasari F. A.",
+        "role": "Moderator · The Cyphers",
+        "image": "/images/regis.webp"
+      }
+    ],
+    "gallery": [],
+    "recordings": [
+      {
+        "title": "The Cyphers - REAL or FAKE: Keamanan Data Pribadi di Era Deepfake AI",
+        "url": "https://youtu.be/xThVSbzFvek",
+        "thumbnail": "/images/yt-deepfake.jpg"
+      }
+    ]
   }
 ]
