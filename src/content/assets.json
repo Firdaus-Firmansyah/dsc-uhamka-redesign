@@ -111,7 +111,7 @@
     "src": "/optimized/Deepfake.webp",
     "width": 1024,
     "height": 576,
-    "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoMAAcAA8BgJZwAAqsqXy+gAAD+7/pqn2iid5ibRc0Jr3RdKsOkgWwAAAA="
+    "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoMAAcAA8BgJZwAArJpITEGAAD+7/pqn2iidgJn3iR07cVQ7rDDvasAAAA="
   },
   "/images/deta.webp": {
     "src": "/optimized/deta.webp",
@@ -289,9 +289,9 @@
   },
   "/images/yt-deepfake.jpg": {
     "src": "/optimized/yt-deepfake.webp",
-    "width": 1280,
-    "height": 720,
-    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABQAQCdASoMAAcAA8BgJYwABDOAAP7wTpxL5o9zbpFjlRoFG3R8eGjs5+Xe1tA7pOo51AAA"
+    "width": 1024,
+    "height": 576,
+    "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoMAAcAA8BgJZwAArJpITEGAAD+7/pqn2iidgJn3iR07cVQ7rDDvasAAAA="
   },
   "/images/yt-figma.jpg": {
     "src": "/optimized/yt-figma.webp",
