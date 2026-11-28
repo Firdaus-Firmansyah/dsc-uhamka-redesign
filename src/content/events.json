@@ -67,7 +67,8 @@
     "recordings": [
       {
         "title": "Tech Talk & Workshop: Mastering Figma Workflow & Design System",
-        "url": "https://youtu.be/6f6AjX4ZknA"
+        "url": "https://youtu.be/6f6AjX4ZknA?t=0s",
+        "thumbnail": "/images/yt-figma.jpg"
       }
     ]
   },
@@ -107,11 +108,13 @@
     "recordings": [
       {
         "title": "Study Jams Digital Creative - Crash Course UI/UX #1",
-        "url": "https://youtu.be/Ulkh_nyxLFE"
+        "url": "https://youtu.be/Ulkh_nyxLFE",
+        "thumbnail": "/images/yt-uiux-1.jpg"
       },
       {
         "title": "Study Jams Digital Creative - Crash Course UI/UX #2",
-        "url": "https://youtu.be/0S7qWtNQUo4"
+        "url": "https://youtu.be/0S7qWtNQUo4",
+        "thumbnail": "/images/yt-uiux-2.jpg"
       }
     ]
   },
@@ -152,7 +155,8 @@
     "recordings": [
       {
         "title": "Belajar Bikin Dashboard Interaktif Pakai Tableau dari Nol ft. Dicky Lihardo Data Science Indonesia",
-        "url": "https://youtu.be/D_ejxYQybSY"
+        "url": "https://youtu.be/D_ejxYQybSY",
+        "thumbnail": "/images/yt-tableau.jpg"
       }
     ]
   },

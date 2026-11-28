@@ -161,6 +161,12 @@
     "height": 180,
     "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4WAoAAAAQAAAACwAAAgAAQUxQSCUAAAAAAHElODkLAAApAAAAOeaRfo53joqQj4yKIngmMCk9LTxHkDdCAFZQOCAYAAAAMAEAnQEqDAADAAPAYCWkAANwAP7zswAA"
   },
+  "/images/Logo DSC Uhamkaaa.png": {
+    "src": "/optimized/Logo DSC Uhamkaaa.webp",
+    "width": 1600,
+    "height": 240,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4WAoAAAAQAAAACwAAAQAAQUxQSBkAAAAAj1SpSzg7Oi87NDI7q2mwQhUVGBcSFBMAAFZQOCAmAAAAsAEAnQEqDAACAAPAYCWcAAL3hC794AD+v5hd8M3+YY/Lg0POgAA="
+  },
   "/images/Logo-Dsc-Uhamka-HD.png": {
     "src": "/optimized/Logo-Dsc-Uhamka-HD.webp",
     "width": 1502,
@@ -256,6 +262,30 @@
     "width": 640,
     "height": 677,
     "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4WAoAAAAQAAAACgAACwAAQUxQSB8AAAABHyAQSPxZd2iNiIgFBBoWnyRKiGL6x9Egov8pzLkGAFZQOCBKAAAA8AEAnQEqCwAMAAPAYCWIAnQA3PlYbpZgAP6/fC8ft5pn4VxCaU+KSpbKKn/0UNX89KKPwwbfHyUrbe15Le5kMhRAFz8q77AAAAA="
+  },
+  "/images/yt-figma.jpg": {
+    "src": "/optimized/yt-figma.webp",
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAcAA8BgJaAC7AELYzUA5SQsAP7oTNd2+hZsV7Vx/0yUCbbCGlsG3ViEcMR3jhWXi7DoU5J3eMNXOAOPrxrIAAA="
+  },
+  "/images/yt-tableau.jpg": {
+    "src": "/optimized/yt-tableau.webp",
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoMAAcAA8BgJZwAAt0MK0GAAP7ranYaSm1j7uVtaBg8T8CWv5fk//wbuaAgWls0AAA="
+  },
+  "/images/yt-uiux-1.jpg": {
+    "src": "/optimized/yt-uiux-1.webp",
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoMAAcAA8BgJZQC7ADp/YFQIgAA/vOLVLkREm1zxne3aB/ww1rEyX52wZ9sfUS85tUsi91h9IA4AA=="
+  },
+  "/images/yt-uiux-2.jpg": {
+    "src": "/optimized/yt-uiux-2.webp",
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAABwAQCdASoMAAcAA8BgJaQAAg+4AAD+84teckv6m0I+efP8EkTf0Ku9jW3LOAAA"
   },
   "/images/Yumansyah.png": {
     "src": "/optimized/Yumansyah.webp",
