@@ -66,6 +66,18 @@ body{isolation:isolate}main,.footer{position:relative;z-index:1}
 .recording-body h3{font-size:15px;line-height:1.45;font-weight:600;color:var(--ink)}
 .recording-cta{margin-top:auto;padding-top:6px;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;color:var(--blue)}
 .doc-archive-link{margin-top:20px;display:inline-flex}
+/* Lenis smooth scroll & GSAP word reveal */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.gsap-word-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.gsap-word{display:inline-block;will-change:transform,opacity}
+/* Let Framer Motion drive card lift physics without CSS transform fighting */
+.event-card,.recording-card{transition:border-color .22s,box-shadow .22s,background-color .22s}
+.event-card:hover,.recording-card:hover{transform:none;box-shadow:var(--shadow)}
+.metric,.member-card,.help-card,.next-event,.feature-card,.lead-spotlight,.checklist label{transition:border-color .22s,box-shadow .22s,background-color .22s}
+.metric:hover,.help-card:hover,.next-event:hover,.feature-card:hover,.lead-spotlight:hover{box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--blue) 30%,var(--border))}
+.checklist label:hover{border-color:color-mix(in srgb,var(--blue) 40%,var(--border))}
 @media(max-width:1100px){.hero-photo-main{height:390px;border-top-left-radius:100px}.photo-story strong{font-size:26px}.hero-photo-note{padding:15px;gap:10px}.hero-photo-note p{font-size:9px}.hero h1{font-size:46px}}
 @media(max-width:850px){.hero-photo-main{height:360px;border-top-left-radius:80px}.photo-location{font-size:6px;right:12px;top:17px}.photo-story{left:22px;right:22px}.photo-story strong{font-size:24px}.hero-photo-note{margin-right:0}.hero-photo-note>svg{display:none}.hero h1{font-size:39px}.hero-copy>p{font-size:12px}}
 @media(max-width:650px){.hero h1{font-size:clamp(39px,10vw,57px)}.hero-copy>p{font-size:13px}.editorial-hero-art{padding:15px 0 15px;margin-top:16px}.hero-photo-main{height:370px;border-radius:95px 15px 15px 15px}.photo-location{font-size:7px;right:18px;top:22px}.photo-story strong{font-size:29px;max-width:290px}.hero-photo-note{margin:-22px 12px 0;padding:16px}.hero-photo-note strong{font-size:11px}.hero-photo-note p{font-size:9px}.hero-photo-note>svg{display:block;width:16px}.editorial-caption{font-size:7px;margin-left:15px}.section-heading p{font-size:13px}.eyebrow{font-size:9px}.team-grid{column-gap:15px}.member-card h3{font-size:14px}.member-card p{font-size:11px}.member-role{font-size:10px}.member-division{font-size:8px}.event-meta{font-size:10px}.event-card-bottom>span{font-size:10px}.community-story p{font-size:13px}}
