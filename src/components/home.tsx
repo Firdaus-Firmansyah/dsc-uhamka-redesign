@@ -12,11 +12,11 @@ import type {Event} from '@/types/event';
 import {HeroLogo} from '@/components/hero-logo';
 const words=['real-world code.','thoughtful design.','your next chapter.'];
 const partnerLogos = [
-  ['Media-Sponsor-GSA.png', 'Google Student Ambassadors'],
-  ['Shinjisho.png', 'Shinji Sho'],
-  ['act.png', 'ACT'],
-  ['dsi.png', 'Data Science Indonesia'],
-  ['kretya.png', 'Kretya Studio'],
+  ['Media-Sponsor-GSA.png', 'Google Student Ambassadors', ''],
+  ['Shinjisho.png', 'Shinji Sho', 'partner-logo-invert'],
+  ['act.png', 'ACT', 'partner-logo-outline'],
+  ['dsi.png', 'Data Science Indonesia', 'partner-logo-badge'],
+  ['kretya.png', 'Kretya Studio', 'partner-logo-invert'],
 ];
 const repeatedLogos = [...partnerLogos, ...partnerLogos];
 
@@ -27,6 +27,6 @@ export function Home(){const [word,setWord]=useState(0);const reduced=useReduced
  <section className="section container"><SectionHeading eyebrow="Find your starting point" title="Different passions. Shared possibilities." action={<Link className="text-link" href="/divisions/">Meet the divisions<ArrowUpRight size={18}/></Link>}>Three ways to explore technology. A thousand ways to make it your own.</SectionHeading><DivisionTabs/></section>
  <section className="events-section section"><div className="container"><SectionHeading eyebrow="Never stop being a beginner" title="Less watching. More doing." action={<Link className="text-link" href="/events/">All events<ArrowUpRight size={18}/></Link>}>Community-led sessions that turn “what if” into “I made this”.</SectionHeading><div className="home-event-grid"><EventCard event={eventData[0] as Event} featured/><div className="event-side"><EventCard event={eventData[2] as Event}/><div className="next-event"><CalendarDays size={23}/><div><h3>Your next learning moment?</h3><p>New sessions are announced in our community.</p><JoinButton className="text-link">Stay in the loop</JoinButton></div></div></div></div></div></section>
  <section className="section container community-story"><div className="community-visual"><div className="community-portrait portrait-one"><Photo src="/images/Tiananmen.webp" alt="Tiananmen, DSC UHAMKA Lead"/></div><div className="community-portrait portrait-two"><Photo src="/images/Adinda.webp" alt="Adinda, core team member"/></div><div className="community-portrait portrait-three"><Photo src="/images/Firdaus.webp" alt="Firdaus, The Pixels lead"/></div><div className="community-sticker"><Users size={20}/><span>Your kind of people.</span></div><span className="community-caption">DIFFERENT BACKGROUNDS. ONE SHARED CURIOSITY.</span></div><div><span className="eyebrow">People first. Always.</span><h2>You don’t have to<br/>figure it out alone.</h2><p>We’re designers, developers, and people who are still deciding. What connects us? A belief that the best way to grow is to help each other.</p><p>No perfect portfolio required. Just bring your curiosity.</p><Link href="/team/" className="button secondary">Meet the people behind DSC<ArrowUpRight size={18}/></Link></div></section>
- <section className="partners container"><span className="eyebrow">Good company. Greater possibilities.</span><div className="partners-marquee"><div className="partners-track"><div className="partners-group">{repeatedLogos.map(([src,name],i)=><div className="partner-logo-item" key={`g1-${src}-${i}`}><Photo src={`/images/${src}`} alt={name} sizes="(max-width: 650px) 180px, (max-width: 850px) 240px, 350px"/></div>)}</div><div className="partners-group" aria-hidden="true">{repeatedLogos.map(([src,name],i)=><div className="partner-logo-item" key={`g2-${src}-${i}`}><Photo src={`/images/${src}`} alt={name} sizes="(max-width: 650px) 180px, (max-width: 850px) 240px, 350px"/></div>)}</div></div></div></section>
+ <section className="partners container"><span className="eyebrow">Good company. Greater possibilities.</span><div className="partners-marquee"><div className="partners-track"><div className="partners-group">{repeatedLogos.map(([src,name,variant],i)=><div className={`partner-logo-item ${variant}`.trim()} key={`g1-${src}-${i}`}><Photo src={`/images/${src}`} alt={name} sizes="(max-width: 650px) 180px, (max-width: 850px) 240px, 350px"/></div>)}</div><div className="partners-group" aria-hidden="true">{repeatedLogos.map(([src,name,variant],i)=><div className={`partner-logo-item ${variant}`.trim()} key={`g2-${src}-${i}`}><Photo src={`/images/${src}`} alt={name} sizes="(max-width: 650px) 180px, (max-width: 850px) 240px, 350px"/></div>)}</div></div></div></section>
  <section className="cta-band container"><span className="eyebrow"><span className="tiny-dot"/>Your curiosity belongs here</span><h2>Come for the technology.<br/><span className="soft-heading">Stay for the people.</span></h2><JoinButton>Find your community</JoinButton><p>Open to all UHAMKA students. Always free.</p><span className="cta-asterisk" aria-hidden="true">✳</span></section>
  </>}

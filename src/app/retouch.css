@@ -8,6 +8,9 @@
 .partner-logo-item img, .partners img, .partners .partner-logo-item img{width:auto!important;height:155px!important;max-height:155px!important;max-width:320px!important;object-fit:contain;filter:none!important;opacity:1!important;transition:transform .35s}
 .partner-logo-item:hover img, .partners .partner-logo-item:hover img{transform:scale(1.06)}
 [data-theme=dark] .partner-logo-item img, [data-theme=dark] .partners img, [data-theme=dark] .partners .partner-logo-item img{filter:none!important;opacity:1!important}
+[data-theme=dark] .partners .partner-logo-item.partner-logo-invert img{filter:brightness(0) invert(1)!important}
+[data-theme=dark] .partners .partner-logo-item.partner-logo-badge img{aspect-ratio:1/1;border-radius:50%;border:2px solid rgba(255,255,255,.78);box-shadow:0 0 22px rgba(138,180,248,.32);filter:brightness(1.85) saturate(1.25)!important}
+[data-theme=dark] .partners .partner-logo-item.partner-logo-outline img{filter:drop-shadow(0 0 2px rgba(255,255,255,.85)) drop-shadow(0 0 12px rgba(56,189,248,.25))!important}
 
 @keyframes partnersSlide{
   0%{transform:translateX(0)}
