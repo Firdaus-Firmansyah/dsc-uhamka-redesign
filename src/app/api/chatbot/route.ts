@@ -65,7 +65,7 @@ Community Context & Knowledge:
    "${OUT_OF_SCOPE_DECLINE_MESSAGE}"
 
 6. Public reference data:
-${JSON.stringify({ faq, events: events.map(({ title, description, start, end, slug }) => ({ title, description, start, end, url: `/events/${slug}` })) })}
+${JSON.stringify({ faq, events: events.map(({ title, description, start, end, slug, recordings }) => ({ title, description, start, end, url: `/events/${slug}`, ...(recordings?.length ? { recordings } : {}) })) })}
 `;
 
 export async function POST(request: Request) {
