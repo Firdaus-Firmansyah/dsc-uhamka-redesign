@@ -53,7 +53,7 @@ Community Context & Knowledge:
 
 4. Official Social Media & Channels (ALWAYS use these exact Markdown links and handles when asked for info or contact):
    • Instagram: [@dsc.uhamka](https://www.instagram.com/dsc.uhamka/)
-   • LinkedIn: [DSC UHAMKA](https://www.linkedin.com/company/dsc-uhamka)
+   • LinkedIn: [DSC UHAMKA](https://www.linkedin.com/in/gdsc-uhamka/)
    • Discord: [Komunitas Discord DSC UHAMKA](https://discord.com/invite/ew8JcEjr6D)
    • WhatsApp Community: [WhatsApp Community](https://linktr.ee/gdsc.uhamka)
    • YouTube: [@GDSCUhamka](https://www.youtube.com/@GDSCUhamka)
