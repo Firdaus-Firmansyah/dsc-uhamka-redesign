@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import {isSameOrigin,readMessage,rateLimit} from '../src/lib/api';
 import {GET as verify} from '../src/app/api/certificate/verify/[id]/route';
 import {POST as chat} from '../src/app/api/chatbot/route';
+import {GET as getContent} from '../src/app/api/content/[slug]/route';
+import {GET as listDrive} from '../src/app/api/drive/list/route';
+import type {NextRequest} from 'next/server';
 // JS schema is shared with the standalone sync CLI.
 import {parseRows} from '../scripts/cms-schema.mjs';
 const id='b3856247-289c-46ed-a55f-3bd24b1782c0';
@@ -46,4 +49,11 @@ test('Gemini request succeeds through server-only fetch and handles provider fai
   globalThis.fetch=async(input)=>String(input).includes('redis.test')?Response.json([{result:1},{result:1}]):new Response('private provider error',{status:500});
   const error=await chat(req());assert.equal(error.status,502);assert.doesNotMatch(await error.text(),/private provider/);
  }finally{globalThis.fetch=originalFetch;process.env=env}
+});
+test('content API enforces strict public allowlist and drive API fails closed when unconfigured',async()=>{
+ const req=new Request('https://site.test/api') as unknown as NextRequest;
+ assert.equal((await getContent(req,{params:Promise.resolve({slug:'faq'})})).status,200);
+ assert.equal((await getContent(req,{params:Promise.resolve({slug:'../package'})})).status,404);
+ assert.equal((await getContent(req,{params:Promise.resolve({slug:'asset-sources'})})).status,404);
+ assert.equal((await listDrive(req)).status,503);
 });
