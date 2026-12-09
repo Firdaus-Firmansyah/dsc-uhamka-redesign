@@ -59,15 +59,7 @@
   =============================================================================
 -->
 
-<div align="center">
-  <a href="https://dsc-uhamka.vercel.app" target="_blank" rel="noopener noreferrer">
-    <img src="./docs/media/banner-dark.png" alt="Pratinjau Video Demonstrasi DSC UHAMKA (Drag & drop docs/media/dsc-uhamka-demo.mp4 di GitHub Editor)" width="92%" />
-  </a>
-  <br />
-  <sub>
-    🎬 <em>Siap di-embed sebagai GitHub Native Video Player:</em> drag &amp; drop file <code>docs/media/dsc-uhamka-demo.mp4</code> (&lt; 10 MB, dibuat dengan <a href="https://www.remotion.dev/">Remotion</a>) langsung di editor web GitHub untuk mengganti pratinjau di atas.
-  </sub>
-</div>
+https://github.com/user-attachments/assets/9d5ff482-4d95-4ec0-aecb-c5be09184147
 
 ---
 
