@@ -10,7 +10,7 @@
 
 <div align="center">
 
-# 🌐 DSC UHAMKA — Modern Community Web Platform
+# 🌐 DSC UHAMKA — Community Web Platform
 
 **Developer Student Clubs Universitas Muhammadiyah Prof. DR. HAMKA (FTII)**  
 *Editorial Google Clarity × Antigravity Micro-Interactions × Hardened Full-Stack Next.js 15*
